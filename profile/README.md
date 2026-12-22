@@ -16,7 +16,7 @@ I don't write code instead of your team. I can help the most if you already have
 
 More than 19 years in software development:
 
-- **9 years in automotive** (Continental, Valeo), as developer and team lead (working with ASPICE assessment framework)
+- **9 years in automotive** (Continental, Valeo), as a developer and team lead (working with the ASPICE assessment framework)
 - **More than 6 years in cybersecurity** (OPSWAT), as a developer and team lead in an agile environment
 - **mentorIT since 2024**, as a software development consultant and mentor, now also helping teams introduce AI-supported workflows
 
